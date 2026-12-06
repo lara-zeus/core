@@ -31,7 +31,6 @@ class CoreServiceProvider extends PackageServiceProvider
                 'wind',
                 'dynamic-dashboard',
                 'rhea',
-                'artemis',
                 'matrix-choice',
                 'core',
                 'popover',
@@ -73,11 +72,7 @@ class CoreServiceProvider extends PackageServiceProvider
         $folder = resource_path('views/vendor/zeus/themes/' . config('zeus.theme') . '/' . $path);
 
         if (! is_dir($folder)) {
-            // check artemis folder
-            $folder = base_path('vendor/lara-zeus/artemis/resources/views/themes/' . config('zeus.theme') . '/' . $path);
-            if (! is_dir($folder)) {
-                $viewPath = 'zeus::themes.zeus.' . $path;
-            }
+            $viewPath = 'zeus::themes.zeus.' . $path;
         }
 
         View::share($path . 'Theme', $viewPath);

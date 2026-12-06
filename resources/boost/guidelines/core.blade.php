@@ -4,7 +4,7 @@ Lara Zeus Core is the shared foundation package for Lara Zeus plugins (`bolt`, `
 
 ### Key Classes & Assets
 - Service provider: `LaraZeus\Core\CoreServiceProvider` (package name: `zeus`)
-- Theme helper: `LaraZeus\Core\CoreServiceProvider::setThemePath(string $path)` — resolves views from `resources/views/vendor/zeus/themes/{theme}/{path}`, falling back to `lara-zeus/artemis`, then `zeus::themes.zeus.{path}`, and binds `{path}Theme` into the container/views.
+- Theme helper: `LaraZeus\Core\CoreServiceProvider::setThemePath(string $path)` — resolves views from `resources/views/vendor/zeus/themes/{theme}/{path}`, falling back to `zeus::themes.zeus.{path}`, and binds `{path}Theme` into the container/views.
 - Config file: `config/zeus.php` (`theme`, `layout`, `site_title`, `site_description`, `site_color`, `header_menu`)
 - Registered Filament assets (`lara-zeus`): `filament-lara-zeus` CSS and JS.
 

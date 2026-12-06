@@ -26,7 +26,7 @@ php artisan vendor:publish --tag=zeus-assets
 ```
 
 Key options in `config/zeus.php`:
-- `theme` (default `'zeus'`): active frontend theme name (e.g. `zeus`, or Artemis themes `breeze`, `daisy`, `another-portfolio`).
+- `theme` (default `'zeus'`): active frontend theme name.
 - `layout` (default `'zeus::components.app'`): Blade layout component used by Zeus Livewire pages.
 - `site_title`, `site_description`, `site_color`: default metadata passed to `seo()`.
 - `header_menu` (default `'main-header-menu'`): default navigation handle for header menus.
@@ -39,8 +39,7 @@ use LaraZeus\Core\CoreServiceProvider;
 CoreServiceProvider::setThemePath('my-package');
 // Resolves in order:
 // 1. resources/views/vendor/zeus/themes/{config('zeus.theme')}/my-package
-// 2. vendor/lara-zeus/artemis/resources/views/themes/{config('zeus.theme')}/my-package
-// 3. zeus::themes.zeus.my-package
+// 2. zeus::themes.zeus.my-package
 ```
 This shares `$myPackageTheme` with Blade views and registers `'my-packageTheme'` in the service container.
 
