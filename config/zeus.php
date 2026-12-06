@@ -3,21 +3,11 @@
 return [
     /**
      * set the default theme for all zeus packages
-     *
-     * Available layouts with artemis:
-     *
-     * breeze, daisy, another-portfolio
      */
     'theme' => 'zeus',
 
     /**
      * set the defualt layout component
-     *
-     * Available layouts with artemis:
-     *
-     * zeus::themes.breeze.layouts.app
-     * zeus::themes.daisy.layouts.app
-     * zeus::themes.another-portfolio.layouts.app
      */
     'layout' => 'zeus::components.app',
 

@@ -21,22 +21,45 @@ class CoreServiceProvider extends PackageServiceProvider
     {
         if (class_exists(AboutCommand::class) && class_exists(InstalledVersions::class)) {
             $packages = collect([
-                'helen',
+                // paid
+                'athena',
                 'bolt-pro',
-                'thunder',
-                'hermes',
-                'qr',
-                'bolt',
-                'sky',
-                'wind',
-                'dynamic-dashboard',
-                'rhea',
-                'artemis',
-                'matrix-choice',
-                'core',
-                'popover',
-                'accordion',
+                'helen',
                 'hera',
+                'thunder',
+                'translatable-pro',
+
+                // free
+                'accordion',
+                'activity-timeline',
+                'bolt',
+                'boredom',
+                'chaos',
+                'core',
+                'delia',
+                'dynamic-dashboard',
+                'echoo',
+                'filament-locationpickr-field',
+                'filament-plugin-tools',
+                'hades',
+                'inline-chart',
+                'installer',
+                'laravel-seo',
+                'list-group',
+                'mark',
+                'matrix-choice',
+                'popover',
+                'progress',
+                'qr',
+                'quantity',
+                'replies',
+                'simple-qrcode',
+                'sky',
+                'spatie-translatable',
+                'tabler-icons-enum',
+                'tiles',
+                'torch-filament',
+                'wind',
             ])
                 ->filter(fn (string $package): bool => InstalledVersions::isInstalled("lara-zeus/{$package}"))
                 ->mapWithKeys(fn ($package) => [$package => InstalledVersions::getPrettyVersion("lara-zeus/{$package}")])
@@ -73,11 +96,7 @@ class CoreServiceProvider extends PackageServiceProvider
         $folder = resource_path('views/vendor/zeus/themes/' . config('zeus.theme') . '/' . $path);
 
         if (! is_dir($folder)) {
-            // check artemis folder
-            $folder = base_path('vendor/lara-zeus/artemis/resources/views/themes/' . config('zeus.theme') . '/' . $path);
-            if (! is_dir($folder)) {
-                $viewPath = 'zeus::themes.zeus.' . $path;
-            }
+            $viewPath = 'zeus::themes.zeus.' . $path;
         }
 
         View::share($path . 'Theme', $viewPath);
