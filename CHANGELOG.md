@@ -2,6 +2,15 @@
 
 All notable changes to `zeus` will be documented in this file
 
+## 5.2.3 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/core/pull/153
+* chore: remove lara-zeus/artemis references and fallback by @atmonshi in https://github.com/lara-zeus/core/pull/154
+
+**Full Changelog**: https://github.com/lara-zeus/core/compare/5.2.2...5.2.3
+
 ## v3.1.10 - 2024-08-02
 
 ### What's Changed
@@ -384,11 +393,13 @@ php artisan vendor:publish --tag=zeus-assets
 
 
 
+
 ```
 the same for the views, backup your changes and republish them:
 
 ```bash
 php artisan vendor:publish --tag=zeus-views
+
 
 
 
