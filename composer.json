@@ -57,6 +57,7 @@
     "scripts": {
         "pint": "vendor/bin/pint",
         "test:pest": "vendor/bin/pest --parallel",
+        "test:coverage": "vendor/bin/pest --coverage",
         "test:phpstan": "vendor/bin/phpstan analyse",
         "test": [
             "@test:pest",

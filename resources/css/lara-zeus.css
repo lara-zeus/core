@@ -1,10 +1,40 @@
-@import 'tailwindcss';
+@import 'tailwindcss/theme.css' layer(theme) reference;
+@import 'tailwindcss/utilities.css' layer(utilities);
+@import './theme.css' reference;
 @import './_checkbox-cards.css';
-@import './theme.css';
 
-@source '../../../**/*.php';
+@source '../../src/**/*.php';
+@source '../../resources/views/**/*.blade.php';
+@source '../../../athena/src/**/*.php';
+@source '../../../athena/resources/views/**/*.blade.php';
+@source '../../../bolt/src/**/*.php';
+@source '../../../bolt/resources/views/**/*.blade.php';
+@source '../../../bolt-pro/src/**/*.php';
+@source '../../../bolt-pro/resources/views/**/*.blade.php';
+@source '../../../dynamic-dashboard/src/**/*.php';
+@source '../../../dynamic-dashboard/resources/views/**/*.blade.php';
+@source '../../../sky/src/**/*.php';
+@source '../../../sky/resources/views/**/*.blade.php';
+@source '../../../thunder/src/**/*.php';
+@source '../../../thunder/resources/views/**/*.blade.php';
+@source '../../../wind/src/**/*.php';
+@source '../../../wind/resources/views/**/*.blade.php';
+@source '../../../accordion/src/**/*.php';
+@source '../../../accordion/resources/views/**/*.blade.php';
+@source '../../../activity-timeline/src/**/*.php';
+@source '../../../activity-timeline/resources/views/**/*.blade.php';
+@source '../../../inline-chart/src/**/*.php';
+@source '../../../inline-chart/resources/views/**/*.blade.php';
+@source '../../../list-group/src/**/*.php';
+@source '../../../list-group/resources/views/**/*.blade.php';
+@source '../../../matrix-choice/src/**/*.php';
+@source '../../../matrix-choice/resources/views/**/*.blade.php';
+@source '../../../quantity/src/**/*.php';
+@source '../../../quantity/resources/views/**/*.blade.php';
+@source '../../../replies/src/**/*.php';
+@source '../../../replies/resources/views/**/*.blade.php';
 
-@variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where(.dark, .dark *));
 
 /* debug tool 😜 */
 .bord {
