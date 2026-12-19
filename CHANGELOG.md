@@ -2,6 +2,14 @@
 
 All notable changes to `zeus` will be documented in this file
 
+## 5.2.4 - 2026-12-19
+
+### What's Changed
+
+* Optimize CSS builds, add CoreServiceProvider tests, and enable CI coverage by @atmonshi in https://github.com/lara-zeus/core/pull/155
+
+**Full Changelog**: https://github.com/lara-zeus/core/compare/5.2.3...5.2.4
+
 ## 5.2.3 - 2026-12-09
 
 ### What's Changed
@@ -394,11 +402,13 @@ php artisan vendor:publish --tag=zeus-assets
 
 
 
+
 ```
 the same for the views, backup your changes and republish them:
 
 ```bash
 php artisan vendor:publish --tag=zeus-views
+
 
 
 
