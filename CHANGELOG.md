@@ -2,6 +2,14 @@
 
 All notable changes to `zeus` will be documented in this file
 
+## 5.2.5 - 2026-12-19
+
+### What's Changed
+
+* fix: declare CSS cascade layer order in lara-zeus.css by @atmonshi in https://github.com/lara-zeus/core/pull/156
+
+**Full Changelog**: https://github.com/lara-zeus/core/compare/5.2.4...5.2.5
+
 ## 5.2.4 - 2026-12-19
 
 ### What's Changed
@@ -403,11 +411,13 @@ php artisan vendor:publish --tag=zeus-assets
 
 
 
+
 ```
 the same for the views, backup your changes and republish them:
 
 ```bash
 php artisan vendor:publish --tag=zeus-views
+
 
 
 
