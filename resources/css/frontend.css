@@ -1,12 +1,37 @@
 @import 'tailwindcss';
-@import '../../vendor/filament/filament/resources/css/theme.css';
+@import '../../vendor/filament/support/resources/css/index.css';
+@import '../../vendor/filament/actions/resources/css/index.css';
+@import '../../vendor/filament/forms/resources/css/index.css';
+@import '../../vendor/filament/infolists/resources/css/index.css';
+@import '../../vendor/filament/notifications/resources/css/index.css';
+@import '../../vendor/filament/schemas/resources/css/index.css';
+@import '../../vendor/filament/tables/resources/css/index.css';
+@import '../../vendor/filament/widgets/resources/css/index.css';
+@import '../../vendor/filament/filament/resources/css/base.css' layer(base);
+@import '../../vendor/filament/filament/resources/css/utilities.css' layer(utilities);
 @import './_checkbox-cards.css';
 @import './theme.css';
 
-@source '../../vendor/filament/**/*.blade.php';
-@source '../../../**/*.blade.php';
+@source '../../vendor/filament/support/resources/views/**/*.blade.php';
+@source '../../vendor/filament/actions/resources/views/**/*.blade.php';
+@source '../../vendor/filament/forms/resources/views/**/*.blade.php';
+@source '../../vendor/filament/infolists/resources/views/**/*.blade.php';
+@source '../../vendor/filament/notifications/resources/views/**/*.blade.php';
+@source '../../vendor/filament/schemas/resources/views/**/*.blade.php';
+@source '../../vendor/filament/tables/resources/views/**/*.blade.php';
+@source '../../vendor/filament/widgets/resources/views/**/*.blade.php';
 
-@variant dark (&:where(.dark, .dark *));
+@source '../../src/CoreServiceProvider.php';
+@source '../../resources/views/**/*.blade.php';
+@source '../../../athena/resources/views/**/*.blade.php';
+@source '../../../bolt/resources/views/**/*.blade.php';
+@source '../../../bolt-pro/resources/views/**/*.blade.php';
+@source '../../../dynamic-dashboard/resources/views/**/*.blade.php';
+@source '../../../sky/resources/views/**/*.blade.php';
+@source '../../../thunder/resources/views/**/*.blade.php';
+@source '../../../wind/resources/views/**/*.blade.php';
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 /* Sky search result highlight */
 span.highlight {
