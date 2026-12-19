@@ -19,6 +19,20 @@
 @source '../../../thunder/resources/views/**/*.blade.php';
 @source '../../../wind/src/**/*.php';
 @source '../../../wind/resources/views/**/*.blade.php';
+@source '../../../accordion/src/**/*.php';
+@source '../../../accordion/resources/views/**/*.blade.php';
+@source '../../../activity-timeline/src/**/*.php';
+@source '../../../activity-timeline/resources/views/**/*.blade.php';
+@source '../../../inline-chart/src/**/*.php';
+@source '../../../inline-chart/resources/views/**/*.blade.php';
+@source '../../../list-group/src/**/*.php';
+@source '../../../list-group/resources/views/**/*.blade.php';
+@source '../../../matrix-choice/src/**/*.php';
+@source '../../../matrix-choice/resources/views/**/*.blade.php';
+@source '../../../quantity/src/**/*.php';
+@source '../../../quantity/resources/views/**/*.blade.php';
+@source '../../../replies/src/**/*.php';
+@source '../../../replies/resources/views/**/*.blade.php';
 
 @custom-variant dark (&:where(.dark, .dark *));
 

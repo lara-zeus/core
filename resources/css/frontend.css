@@ -30,6 +30,13 @@
 @source '../../../sky/resources/views/**/*.blade.php';
 @source '../../../thunder/resources/views/**/*.blade.php';
 @source '../../../wind/resources/views/**/*.blade.php';
+@source '../../../accordion/resources/views/**/*.blade.php';
+@source '../../../activity-timeline/resources/views/**/*.blade.php';
+@source '../../../inline-chart/resources/views/**/*.blade.php';
+@source '../../../list-group/resources/views/**/*.blade.php';
+@source '../../../matrix-choice/resources/views/**/*.blade.php';
+@source '../../../quantity/resources/views/**/*.blade.php';
+@source '../../../replies/resources/views/**/*.blade.php';
 
 @custom-variant dark (&:where(.dark, .dark *));
 
