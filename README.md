@@ -11,7 +11,7 @@
   ·
   <a href="https://larazeus.com/docs/core">Documentation</a>
   ·
-  <a href="https://discord.com/channels/883083792112300104">Discord</a>
+  <a href="https://discord.com/channels/883083792112300104/1282739874264256562">Discord</a>
   ·
   <a href="https://github.com/lara-zeus/core/issues">Report Issue</a>
 </p>
@@ -134,7 +134,7 @@ composer pint
 
 - **Documentation**: [larazeus.com/docs/core](https://larazeus.com/docs/core)
 - **Live Demo**: [demo.larazeus.com](https://demo.larazeus.com)
-- **Discord**: [Join our Discord channel](https://discord.com/channels/883083792112300104)
+- **Discord**: [Join our Discord channel](https://discord.com/channels/883083792112300104/1282739874264256562)
 - **GitHub Issues**: [Open an issue](https://github.com/lara-zeus/core/issues)
 - **Contact**: [larazeus.com/contact-us](https://larazeus.com/contact-us)
 
