@@ -2,6 +2,18 @@
 
 All notable changes to `zeus` will be documented in this file
 
+## 5.2.6 - 2026-12-27
+
+### What's Changed
+
+* chore: switch dependabot-auto-merge to pull_request trigger by @atmonshi in https://github.com/lara-zeus/core/pull/159
+* Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 by @dependabot\[bot\] in https://github.com/lara-zeus/core/pull/158
+* Bump stefanzweifel/changelog-updater-action from 1.13.3 to 1.13.4 by @dependabot\[bot\] in https://github.com/lara-zeus/core/pull/157
+* Bump shivammathur/setup-php from 2.40.0 to 2.41.0 by @dependabot\[bot\] in https://github.com/lara-zeus/core/pull/160
+* update css build by @atmonshi in https://github.com/lara-zeus/core/pull/161
+
+**Full Changelog**: https://github.com/lara-zeus/core/compare/5.2.5...5.2.6
+
 ## 5.2.5 - 2026-12-19
 
 ### What's Changed
@@ -22,7 +34,7 @@ All notable changes to `zeus` will be documented in this file
 
 ### What's Changed
 
-* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/core/pull/153
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot\[bot\] in https://github.com/lara-zeus/core/pull/153
 * chore: remove lara-zeus/artemis references and fallback by @atmonshi in https://github.com/lara-zeus/core/pull/154
 
 **Full Changelog**: https://github.com/lara-zeus/core/compare/5.2.2...5.2.3
